@@ -5,4 +5,4 @@
     - [RTV Config](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/RTV-Config)
   - Creating extensions
     - [Using pam in other gamemodes](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Using-pam-in-other-gamemodes)
-    - [Creating your own pam addon](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Creating-your-own-pam-gui-addon)
+    - [Creating your own pam gui addon](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Creating-your-own-pam-gui-addon)
