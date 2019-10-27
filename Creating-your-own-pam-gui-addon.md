@@ -39,4 +39,4 @@ PAM_OnPlayerUnVoted | player(the player that revokes their vote) | ...a player r
 PAM_OnWinnerAnnounced | number(the id of the winning map) | ...the winner gets announced
 
 # Examples
-- [Custom GUI Example Addon]()
+- [Custom GUI Example Addon](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/tree/Wiki/ttt_pam_gui_example/)
