@@ -1,1 +1,0 @@
-[home](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki)
