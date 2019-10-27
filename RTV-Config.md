@@ -11,7 +11,7 @@ The RTV configuration file is located in the "pam" folder in the data folder and
 
 | Variable | Description | Default Value | Constraints | Examples |
 | --- | --- | --- | --- | --- |
-| IsEnabled | Enables / Disables the RTV feature | false | must be true or false | when true RTV is enabled / when false RTV is disabled |
-| NeededPlayerPercentage | The percantage of players needed to start a vote using RTV-Commands | 0.6 | must be a floating point value between 0 and 1 | when set to 0.5, half of the players have to run an RTV-Command / when set to 0, one player has to run an RTV-Command / when set to 1, all players have to run an RTV-Command |
-| VoteLength | The length of the voting time | 60.0 | must be a number / mustn't be negative | when set to 60 players will have 60 seconds to vote on maps |
-| AllowAllMaps | Allow all maps to be voted on. This ignores the restrictions from the recently played maps and the MaxMapAmount | false | must be true or false | when set to true all maps with fitting prefixes will be selectable / when set to false the constraints from the recent maps and the maxMapAmount will apply |
+| IsEnabled | enables/disables the RTV feature | false | must be true or false | - |
+| NeededPlayerPercentage | the percentage of players needed to start a vote using rtv | 0.6 | must be a floating point value between 0 and 1 | X -> when the amount of players wanting rtv is bigger than X * the amount of players in the game a vote starts |
+| VoteLength | the length of the voting time | 60.0 | must be a non negative number | X -> the players have X seconds to vote |
+| AllowAllMaps | allows ignoring the map restrictions from MaxMapAmount and MapsBeforeRevote | false | must be true or false | - |
