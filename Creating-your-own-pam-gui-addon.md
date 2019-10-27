@@ -1,7 +1,7 @@
 # Important Clientsided Global Variables
 
 Name | Type/value | LifeCycle| Description
--|-|-
+-|-|-|-
 PAM | table | - | stores all important vote related variables
 PAM.STATE_DISABLED | - | Constant | unique identifier for the state where no vote has started yet
 PAM.STATE_STARTED | - | Constant  | unique identifier for the state where a vote has started, but the winner yet has to be decided
