@@ -24,7 +24,7 @@ PAM.Votes | table(SteamID->mapID) | only valid while a vote is happening | store
 
 Name | Parameters | used by...
 -|-|-
-PAM_Vote | UInt32 | ...clients to vote on maps
+PAM_Vote | UInt32(mapID) | ...clients to vote on maps
 PAM_UnVote | | ...clients to reset their vote on maps
 PAM_RTV | | ...clients to participate in RTV
 
