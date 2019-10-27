@@ -1,7 +1,7 @@
-# Playcounts
+## Playcounts
 Everytime a map is played a counter will increase and be saved server sided. When voting on maps the buttons will show the number of times the map has been played on this server before.
 
-# Favorising
+## Favorising
 Maps can be added as Favorites. To add/remove them simply click on the heart icon in the lower right corner of the map button.
 Favorites are stored client sided.
 There is a button to only show favorised maps. Clicking it again will toggle between the favorised only and the regular state.
