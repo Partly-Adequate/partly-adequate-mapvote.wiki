@@ -1,1 +1,42 @@
-TODO
+# Important Clientsided Global Variables
+
+Name | Type/value | Description
+-|-|-
+PAM | table | stores all important vote related variables
+PAM.STATE_DISABLED | - | unique identifier for the state where no vote has started yet
+PAM.STATE_STARTED | - | unique identifier for the state where a vote has started, but the winner yet has to be decided
+PAM.STATE_FINISHED | - | unique identifier for the state where a vote has finished and the winner is decided
+PAM.State | - | stores the current state of the vote.
+PAM.Maps | table of mapinfos | stores all currently votable maps once a vote has started
+PAM.Votes | table(SteamID->mapID) | stores all current votes
+
+
+# Structures
+## MapInfo
+  - id
+    - number used for unique identification
+  - name
+    - the mapname as a string
+  - playcount
+    - the number of times this map has been played
+
+# NetMessages
+
+Name | Parameters | used by...
+-|-|-
+PAM_Vote | UInt32 | ...clients to vote on maps
+PAM_UnVote | | ...clients to reset their vote on maps
+PAM_RTV | | ...clients to participate in RTV
+
+# Hooks
+These are for creating custom guis. Returning true in any of these disables the default gui actions
+
+Name | Parameters(Description) | Called whenever...
+-|-|-
+PAM_OnVoteStarted | | ... a vote starts after the global variables have been initialized
+PAM_OnPlayerVoted | player(the player that voted), number(the id of the map the player voted for) | ...a player votes on a map
+PAM_OnPlayerUnVoted | player(the player that revokes their vote) | ...a player revokes their vote
+PAM_OnWinnerAnnounced | number(the id of the winning map) | ...the winner gets announced
+
+# Examples
+- [Custom GUI Example Addon]()
