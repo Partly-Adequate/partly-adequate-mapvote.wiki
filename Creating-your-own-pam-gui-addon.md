@@ -1,18 +1,18 @@
 # Important Clientsided Global Variables
 
-Name | Type/value | Description
+Name | Type/value | LifeCycle| Description
 -|-|-
-PAM | table | stores all important vote related variables
-PAM.STATE_DISABLED | - | unique identifier for the state where no vote has started yet
-PAM.STATE_STARTED | - | unique identifier for the state where a vote has started, but the winner yet has to be decided
-PAM.STATE_FINISHED | - | unique identifier for the state where a vote has finished and the winner is decided
-PAM.State | - | stores the current state of the vote.
-PAM.Maps | table of mapinfos | stores all currently votable maps once a vote has started
-PAM.Votes | table(SteamID->mapID) | stores all current votes
+PAM | table | - | stores all important vote related variables
+PAM.STATE_DISABLED | - | Constant | unique identifier for the state where no vote has started yet
+PAM.STATE_STARTED | - | Constant  | unique identifier for the state where a vote has started, but the winner yet has to be decided
+PAM.STATE_FINISHED | - | Constant  | unique identifier for the state where a vote has finished and the winner is decided
+PAM.State | - | gets updated on state changes | stores the current state of the vote.
+PAM.Maps | table of mapinfos | only valid while a vote is happening | stores all currently votable maps once a vote has started
+PAM.Votes | table(SteamID->mapID) | only valid while a vote is happening | stores all current votes
 
 
-# Structures
-## MapInfo
+## Structures
+### MapInfo
   - id
     - number used for unique identification
   - name
