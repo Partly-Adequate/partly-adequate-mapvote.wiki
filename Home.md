@@ -5,4 +5,4 @@ Partly Adequate Mapvote
   - Main config
   - RTV Config
 - Creating extensions
-  - Creating your own pam gui addon
+  - own pam gui addon
