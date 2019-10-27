@@ -1,4 +1,4 @@
-- [PAM](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki)
+- [Home](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki)
   - [Features](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Features)
   - Configuration
     - [Main Config](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Main-Config)
