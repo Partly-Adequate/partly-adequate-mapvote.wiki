@@ -9,17 +9,9 @@ There is a button to only show favorised maps. Clicking it again will toggle bet
 # Sorting
 There is a combobox in the votescreen containing 4 different sort options:
 1. Most Played
-
-	The most played maps will be listed first
 2. Least Played
-
-	The least played maps will be listed first
-3. Mapname [ASC]
-
-	Sorting by mapname in ascending order ("a" before "b")
-4. Mapname [DESC]
-
-	Sorting by mapname in descending order ("b" before "a")
+3. Name (a-z)
+4. Name (z-a)
 
 # Searching
 There is a textfield in the votescreen where searchterms can be inserted.
