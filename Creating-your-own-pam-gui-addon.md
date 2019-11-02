@@ -1,3 +1,6 @@
+Everything listed here will change in the next update.
+===
+
 # Important Clientsided Global Variables
 
 Name | Type/value | LifeCycle| Description
