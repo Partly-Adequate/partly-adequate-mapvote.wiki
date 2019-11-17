@@ -1,4 +1,4 @@
-The Configuration file for this addon is located in the "pam" folder in the data folder and looks like this:
+The Configuration file for this addon is located in the "GarrysMod/garrysmod/data/pam/" folder and looks like this:
 ```json
 {
 	"MapPrefixes":["ttt_"],
