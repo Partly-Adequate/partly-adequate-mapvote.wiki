@@ -1,4 +1,4 @@
-The RTV configuration file is located in the "pam" folder in the data folder and looks like this:
+The RTV configuration file is located in the "GarrysMod/garrysmod/data/pam/" folder and looks like this:
 ```json
 {
 	"IsEnabled":false,
