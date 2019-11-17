@@ -1,7 +1,7 @@
 ## General pam features
 
 ### Playcounts
-Everytime a map is played a counter will increase and be saved server sided. When voting on maps the buttons will show the number of times the map has been played on this server before.
+Everytime a map is played a counter will increase and be saved server sided.
 
 ### RTV
 When enabled, players can use a the command "ttt_pam_rtv" (will be renamed to "pam_rtv" in the next update) to start a vote without needing admin permissions. Once enough players ran this commands a vote starts.
@@ -9,11 +9,18 @@ When enabled, players can use a the command "ttt_pam_rtv" (will be renamed to "p
 ### QOL
 You can use the command "ttt_pam_toggle_menu" (will be renamed to pam_toggle_menu in the next update) to close / reopen the pam menu in case you closed it or want to change your vote.
 
-## GUI dependant features
+### Soft Dependencies
+#### ULX
+Adds some useful ulx commands for starting/canceling votes manually.
+
+#### TTT2
+Supports the TTT2 bind system for the commands.
+
+## GUI dependent features
 These features are supported with the default pam gui. Pam gui addons may not support all of these
 
 ### Favorising
-Maps can be added as Favorites. To add/remove them simply click on the heart icon in the lower right corner of the map button.
+Maps can be added as favorites. To add/remove them simply click on the heart icon in the lower right corner of the map button.
 Favorites are stored client sided.
 There is a button to only show favorised maps. Clicking it again will toggle between the favorised only and the regular state.
 
