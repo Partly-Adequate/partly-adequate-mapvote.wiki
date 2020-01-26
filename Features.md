@@ -4,10 +4,14 @@
 Everytime a map is played a counter will increase and be saved server sided.
 
 ### RTV
-When enabled, players can use a the command "ttt_pam_rtv" (will be renamed to "pam_rtv" in the next update) to start a vote without needing admin permissions. Once enough players ran this commands a vote starts.
+When enabled, players can use a the command "pam_rtv" to start a vote without needing admin permissions. Once enough players ran this commands a vote starts.
 
 ### QOL
-You can use the command "ttt_pam_toggle_menu" (will be renamed to pam_toggle_menu in the next update) to close / reopen the pam menu in case you closed it or want to change your vote.
+You can use the command "pam_toggle_menu" to close / reopen the pam menu in case you closed it or want to change your vote.
+
+### Extensions
+Extensions are additional addons that can change the ux of pam entirely.
+You can use the command "pam_extension_manager" to open the extension manager. You can enable/disable extensions there.
 
 ### Soft Dependencies
 #### ULX
@@ -17,7 +21,7 @@ Adds some useful ulx commands for starting/canceling votes manually.
 Supports the TTT2 bind system for the commands.
 
 ## GUI dependent features
-These features are supported with the default pam gui. Pam gui addons may not support all of these
+These features are supported with the default pam gui. Pam gui extensions may not support all of these.
 
 ### Favorising
 Maps can be added as favorites. To add/remove them simply click on the heart icon in the lower right corner of the map button.
