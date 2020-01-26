@@ -1,12 +1,11 @@
 The RTV configuration file is located in the "GarrysMod/garrysmod/data/pam/" folder and looks like this:
 ```json
 {
-	"IsEnabled":false,
-	"NeededPlayerPercentage":0.6,
-	"VoteLength":60.0,
-	"AllowAllMaps":false
+	"is_enabled":false,
+	"needed_player_percentage":0.6,
+	"vote_length":60.0,
+	"allow_all_maps":false
 }
-
 ```
 
 | Variable | Description | Default Value | Constraints | Examples |
