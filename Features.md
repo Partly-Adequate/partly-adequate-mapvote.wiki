@@ -1,41 +1,27 @@
-## General pam features
+# RTV
+When enabled, players can use a the command ```pam_rtv``` to start a vote without needing admin permissions. Once enough players ran this commands a vote starts.
 
-### Playcounts
-Everytime a map is played a counter will increase and be saved server sided.
-
-### RTV
-When enabled, players can use a the command "pam_rtv" to start a vote without needing admin permissions. Once enough players ran this commands a vote starts.
-
-### QOL
-You can use the command "pam_toggle_menu" to close / reopen the pam menu in case you closed it or want to change your vote.
-
-### Extensions
+# Extensions
 Extensions are additional addons that can change the ux of pam entirely.
-You can use the command "pam_extension_manager" to open the extension manager. You can enable/disable extensions there.
+PAM has it's own extension manager (accessible via the ```pam_extension_manager``` command).
+The extension manager can be used to enable/disable extensions.
 
-### Soft Dependencies
-#### ULX
-Adds some useful ulx commands for starting/canceling votes manually.
+There currently are 4 default extensions:
+- Dark Votescreen (the gui of pam)
+- RTV Chat Notifications (sends chat messages for indicating rtv progress)
+- RTV Chat Commands (allows players to type "!rtv" or "rtv" in chat to participate in rtv)
+- Default Map Icons (searches in the maps and the maps/thumb folder for map icons)
 
-#### TTT2
-Supports the TTT2 bind system for the commands.
+# Playcounts
+PAM saves how often each map was played. This is saved server sided.
 
-## GUI dependent features
-These features are supported with the default pam gui. Pam gui extensions may not support all of these.
+# QOL
+- The command ```pam_toggle_menu``` closes / opens the votescreen once a vote has started
+- Adds ULX commands for starting/canceling a vote.
+- Supports the TTT2 bind system for all its console commands.
 
-### Favorising
-Maps can be added as favorites. To add/remove them simply click on the heart icon in the lower right corner of the map button.
-Favorites are stored client sided.
-There is a button to only show favorised maps. Clicking it again will toggle between the favorised only and the regular state.
-
-### Sorting
-There is a combobox in the votescreen containing 4 different sort options:
-1. Most Played
-2. Least Played
-3. Name (a-z)
-4. Name (z-a)
-
-### Searching
-There is a textfield in the votescreen where searchterms can be inserted.
-Only maps containing all letters from the searchterm in the correct order in their name will be shown.
-With searchterm "ac" and mapname "abc" the map will be shown even though the letters are not adjacent.
+# Default UI Features
+- Maps can be marked as favorite for easier access.
+- There is a search bar.
+- Maps can be sorted
+- There is an option to only show maps that are being voted on currently
