@@ -80,5 +80,5 @@ hook.Add("PAM_Register_Client_Extensions", "PAM_Register_Example", function()
 end)
 ```
 
-- [Custom GUI Example Extension](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/tree/Wiki/ttt_pam_gui_example/)
+- [Custom GUI Example Extension](https://github.com/Reispfannenfresser/partly-adequate-mapvote/tree/master/wiki/pam_gui_example)
 - [All Default Extensions](https://github.com/Reispfannenfresser/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/client/extensions)
