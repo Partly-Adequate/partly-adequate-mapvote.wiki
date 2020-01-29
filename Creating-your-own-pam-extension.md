@@ -42,12 +42,12 @@ Name | Parameters | Description
 
 # Extensions
 Extensions are tables which contain values and functions.
-There are two values an extension must contain.
 
 Name | Type | Description
 -|-|-
-id | string | A unique identifier. This will also be used as the extensions name in the extension manager.
+name | string | The name the extension manager displays. This should be unique as it is used for identification.
 is_enabled | bool | Set to true to automatically enable this extension when loaded.
+id | integer | will be set automatically.
 
 There are several functions an extension can contain which will be called automatically.
 
@@ -70,7 +70,7 @@ This is the basis for any extension
 ```lua
 local extension = {}
 -- this extension will be named Example
-extension.id = "Example"
+extension.name = "Example"
 -- this extension will be enabled when loaded
 extension.is_enabled = true
 
