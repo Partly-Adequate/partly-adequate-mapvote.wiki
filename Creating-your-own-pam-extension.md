@@ -37,7 +37,7 @@ PAM.GetMapIconMat | string (mapname) | Material (map icon) or nil | Searches for
 
 # Important Hooks
 Name | Parameters | Description
--|-|–
+-|-|-
 "PAM_Register_Client_Extensions" | | This hook should be used for registering extensions.
 
 # Extensions
