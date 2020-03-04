@@ -1,9 +1,14 @@
-# Starting pam
-The function PAM.Start(voteLength, allowAllMaps) starts the mapvote logic.
-This function just has to be called with the wanted parameters and then a vote starts.
+# Manually
+PAM can be started using the built in rtv functionality.
 
-# Canceling pam
-The function PAM.Cancel cancels the current vote.
+PAM can also be started (and cancelled) using [ULX](https://steamcommunity.com/sharedfiles/filedetails/?id=557962280).
 
-# RTV
-RTV should work gamemode independently as long as it's enabled.
+# Automatically
+These are the functions to start/cancel PAM with.
+
+Name | Parameters | Returns | Description
+-|-|-|-
+PAM.Start | number (length of the vote), bool (disable map restrictions) | | Starts PAM with the given parameters.
+PAM.Cancel | | | Cancels PAM
+
+(map restrictions are the map amount and the cooldown system. More information [here](https://github.com/Reispfannenfresser/partly-adequate-mapvote/wiki/Configuring-PAM))
