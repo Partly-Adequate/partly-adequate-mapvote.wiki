@@ -1,4 +1,4 @@
-# Important Clientsided Global Variables
+# Important Clientsided Variables
 
 Name | Type/value | LifeCycle| Description
 -|-|-|-
@@ -11,6 +11,7 @@ PAM.maps | table(MapInfo) | only valid while a vote is happening | stores all cu
 PAM.votes | table(SteamID->mapID) | only valid while a vote is happening | stores all current votes
 PAM.players_wanting_rtv | table(player) | empty when noone voted for rtv | stores all players who want to rock the vote.
 PAM.winning_map_id | int | only valid when the winner was announced | stores the id of the map that has won the vote
+PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning map will be selected
 
 ## Structures
 ### MapInfo
@@ -20,6 +21,13 @@ PAM.winning_map_id | int | only valid when the winner was announced | stores the
     - the mapname as a string
   - playcount
     - the number of times this map has been played
+
+# Global Variables
+Identifier | Type/value | Description
+-|-|-
+"pam_vote_length" | int | synced to the "pam_vote_length" convar
+"pam_rtv_enabled" | bool | synced to the "pam_rtv_enabled" convar
+"pam_rtv_percentage" | float | synced to the "pam_rtv_percentage" convar 
 
 # Important Clientsided Functions
 Name | Parameters | Returns | Description
