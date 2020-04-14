@@ -1,7 +1,7 @@
 # RTV
 When enabled, players can use a the command ```pam_rtv``` to start a vote without needing admin permissions. Once enough players ran this commands a vote starts.
 
-# Simple map filtering
+# Powerful map filtering
 It's possible to specify prefixes which maps must have at least one of.
 There is a whitelist and a blacklist to allow/remove specific maps.
 
