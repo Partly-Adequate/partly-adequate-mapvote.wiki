@@ -1,6 +1,10 @@
 # RTV
 When enabled, players can use a the command ```pam_rtv``` to start a vote without needing admin permissions. Once enough players ran this commands a vote starts.
 
+# Simple map filtering
+It's possible to specify prefixes which maps must have at least one of.
+There is a whitelist and a blacklist to allow/remove specific maps.
+
 # Extensions
 Extensions are additional addons that can change the ux of pam entirely.
 PAM has it's own extension manager (accessible via the ```pam_extension_manager``` command).
