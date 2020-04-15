@@ -23,5 +23,5 @@ Whenever these constraints don't allow for any map to be voteable the current ma
 | Variable | Description | Examples |
 | --- | --- | --- |
 | pam_rtv_enabled | enables/disables rtv | Set this to 0 to disable rtv. Set this to 1 to enable rtv. |
-| pam_rtb_percentage | The percentage of players needed for rtv to start | Set this to 0.6 to start rtv when at least 60% of the players vote for it.|
+| pam_rtv_percentage | The percentage of players needed for rtv to start | Set this to 0.6 to start a vote when at least 60% of the players vote for it.|
 | pam_rtv_delayed | Allows for the rtv votescreen to be delayed to a time where it won't interrupt the flow of the game. (has to be supported by the gamemode. TTT is natively supported.) | Set this to 0 to show rtv immediately once enough players voted for rtv. Set this to 1 to show the rtv votescreen at a more fitting time. |
