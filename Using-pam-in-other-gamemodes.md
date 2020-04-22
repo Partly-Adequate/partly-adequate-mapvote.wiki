@@ -1,3 +1,5 @@
+PAM already supports [these](https://github.com/Reispfannenfresser/partly-adequate-mapvote/wiki/List-of-supported-gamemodes) gamemodes natively. Feel free to suggest gamemodes by opening a [new issue](https://github.com/Reispfannenfresser/partly-adequate-mapvote/issues/new?assignees=Reispfannenfresser&labels=enhancement&template=gamemode_request.md&title=%5BGAMEMODE+REQUEST%5D).
+
 # Manually
 PAM can be started using the built in [rtv functionality](https://github.com/Reispfannenfresser/partly-adequate-mapvote/wiki/Main-Features#rtv).
 
