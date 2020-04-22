@@ -5,6 +5,11 @@ When enabled, players can use a the command ```pam_rtv``` to start a vote withou
 It's possible to specify prefixes which maps must have at least one of.
 There is a whitelist and a blacklist to allow/remove specific maps.
 
+# Gamemode Independence
+PAM supports [these](https://github.com/Reispfannenfresser/partly-adequate-mapvote/wiki/List-of-supported-gamemodes) gamemodes natively.
+Both the RTV functionality and the ULX commands should work across all gamemodes.
+There also is an [easy to use API](https://github.com/Reispfannenfresser/partly-adequate-mapvote/wiki/Using-PAM-in-other-gamemodes) to add support manually.
+
 # Extensions
 Extensions are additional addons that can change the ux of pam entirely.
 PAM has it's own extension manager (accessible via the ```pam_extension_manager``` command).
