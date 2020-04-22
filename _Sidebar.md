@@ -2,5 +2,5 @@
   - [Main features](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Main-Features)
   - [Configuration](https://github.com/Reispfannenfresser/partly-adequate-mapvote/wiki/Configuring-PAM)
 - Creating extensions
-  - [Using PAM in other gamemodes](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Using-pam-in-other-gamemodes)
+  - [Using PAM in other gamemodes](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Using-pam)
   - [Creating your own PAM extension](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Creating-your-own-pam-extension)
