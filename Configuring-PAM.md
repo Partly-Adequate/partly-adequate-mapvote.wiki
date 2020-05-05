@@ -13,9 +13,9 @@ These convars can be used to specify which maps should be voteable.
 
 | Variable | Description | Special Values | Examples |
 | --- | --- | --- | --- |
-| pam_map_prefixes | All maps where at least one of the prefixes fits will be voteable unless they are blacklisted | "" will allow maps with any prefixes | "ttt_,de_" will allow all maps with the "ttt_" prefix and all maps with the "de_" prefix. |
-| pam_map_whitelist | All maps listed here will be voteable | - | "gm_flatgrass,gm_construct" will allow gm_flatgrass and gm_construct to be voteable even if they don't have a fitting prefix.
-| pam_map_blacklist | All maps listed here won't be voteable | - | "gm_flatgrass,gm_construct" will prevent gm_flatgrass and gm_construct to be voteable even if they have a fitting prefix.
+| pam_map_prefixes | All maps where at least one of the prefixes fits will be voteable unless they are blacklisted | `` will allow maps with any prefixes | `ttt_,de_` will allow all maps with the `ttt_` prefix and all maps with the `de_` prefix. |
+| pam_map_whitelist | All maps listed here will be voteable | - | `gm_flatgrass,gm_construct` will allow gm_flatgrass and gm_construct to be voteable even if they don't have a fitting prefix.
+| pam_map_blacklist | All maps listed here won't be voteable | - | `gm_flatgrass,gm_construct` will prevent gm_flatgrass and gm_construct to be voteable even if they have a fitting prefix.
 
 Whenever these constraints don't allow for any map to be voteable the current map will be voteable anyways.
 
