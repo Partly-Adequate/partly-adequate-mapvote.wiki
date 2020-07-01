@@ -6,3 +6,5 @@
   - https://github.com/Mr-Gash/GMod-Deathrun
 - Murder
   - https://github.com/mechanicalmind/murder
+- Hide And Seek
+  - https://github.com/Fafy2801/light-hns
