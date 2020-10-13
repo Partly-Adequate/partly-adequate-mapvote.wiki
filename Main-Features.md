@@ -15,7 +15,7 @@ Extensions are additional addons that can change the ux of pam entirely.
 PAM has it's own extension manager (accessible via the ```pam_extension_manager``` command).
 The extension manager can be used to enable/disable extensions.
 
-There currently are 4 default extensions:
+There currently are 4 extensions integrated into PAM by default:
 - Dark Votescreen (the gui of pam)
 - RTV Chat Notifications (sends chat messages for indicating rtv progress)
 - RTV Chat Commands (allows players to type "!rtv" or "rtv" in chat to participate in rtv)
