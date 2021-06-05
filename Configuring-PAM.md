@@ -1,5 +1,6 @@
 # Main Configuration
-PAM is configured via convars:
+PAM is configured via server sided convars.
+These can be changed in the server's console.
 
 ## Basic Settings
 | Variable | Description | Default Value | Special Values | Examples |
