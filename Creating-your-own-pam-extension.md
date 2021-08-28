@@ -1,3 +1,5 @@
+(A lot of this will change soon to allow for server sided extensions and better configurability)
+
 # Important Clientsided Variables
 
 Name | Type/value | LifeCycle| Description
