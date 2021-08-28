@@ -2,6 +2,8 @@
 PAM is configured via server sided convars.
 These can be changed in the server's console.
 
+(This will soon change to allow for more complex customisation)
+
 ## Basic Settings
 | Variable | Description | Default Value | Special Values | Examples |
 | --- | --- | --- | --- | --- |
