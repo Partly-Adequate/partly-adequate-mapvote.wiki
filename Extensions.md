@@ -1,0 +1,1 @@
+Extensions allow adding more features to PAM.
