@@ -1,3 +1,3 @@
 - [Main features](https://github.com/Reispfannenfresser/ttt-partly-adequate-mapvote/wiki/Main-Features)
 - [Configuration](https://github.com/Reispfannenfresser/partly-adequate-mapvote/wiki/Configuring-PAM)
-- [Extensions]()
+- [Extensions](https://github.com/Partly-Adequate/partly-adequate-mapvote/wiki/Extensions)
