@@ -38,7 +38,7 @@ PAM.special_option_count | int | only valid while a vote is happening | stores t
 PAM.votes | table(SteamID->OptionID) | only valid while a vote is happening | stores all current votes
 PAM.vote_type | string | stores the id of the current vote type
 PAM.winning_option_id | int | only valid when the winner was announced | stores the id of the option that has won the vote
-PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning map will be selected
+PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning option will be selected
 
 ## Important Functions
 Name | Parameters | Returns | Description
@@ -78,6 +78,34 @@ Name|Description|combine_function|parameters
 
 # Server Extensions
 - The server will automatically include all files in `lua/pam/server/extensions`.
+
+## Important Variables
+Name | Type/value | LifeCycle| Description
+-|-|-|-
+PAM | table | - | stores all important vote related variables
+PAM.STATE_DISABLED | - | Constant | unique identifier for the state when no vote has started yet
+PAM.STATE_STARTED | - | Constant  | unique identifier for the state when a vote has started, but the winner yet has to be decided
+PAM.STATE_FINISHED | - | Constant  | unique identifier for the state when a vote has finished and the winner is decided
+PAM.state | - | gets updated on state changes | stores the current state of the vote.
+PAM.options | table(OptionInfo) | only valid while a vote is happening | stores all currently votable options once a vote has started
+PAM.option_count | int | only valid while a vote is happening | stores the total number of options
+PAM.special_option_count | int | only valid while a vote is happening | stores the total number of special options
+PAM.votes | table(SteamID->OptionID) | only valid while a vote is happening | stores all current votes
+PAM.vote_type | string | stores the id of the current vote type
+PAM.winning_option_id | int | only valid when the winner was announced | stores the id of the option that has won the vote
+PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning option will be selected
+
+## Important Functions
+
+Name | Parameters | Returns | Description
+-|-|-|-
+PAM.Start | string (vote type), function (winner callback override), number (vote length override) |  | Starts a vote. Defaults to a mapvote
+PAM.RegisterOption | string (option_name), function option_win_callback | | Registers an option for the current vote. leave option_win_callback blank to use the default callback for the vote.
+PAM.ChangeGamemode | table (option) | | Change the gamemode to the one provided in option.name
+PAM.ChangeMap | table (option) | | Change the map to the one provided in option.name
+PAM.EndRound | | | Notify PAM that the round has ended.
+PAM.Cancel | | | Cancel the current vote
+PAM.GetPickCount | option_name | number | Get the amount of times the option was picked.
 
 ## Regular Events
 
