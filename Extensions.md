@@ -76,9 +76,9 @@ OnVoterRemoved | Called when a voter is removed | `ply` voter
 ## Returning Events
 Name|Description|parameters
 -|-|-
-GetIconMaterial | Gets the material for a votable option | `string` name of the option
+GetWinningKey | Find and return the winning option out of a table of vote results | `table` A table that translates from option ids to the total vote power.
 
 ## Avalanching Events
 Name|Description|combine_function|parameters
 -|-|-|-
-
+GetVotePower | Find and return the vote power for any given player | `steamid` the steam id of the player to determine the vote power for
