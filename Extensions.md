@@ -1,4 +1,25 @@
-Extensions allow adding more features to PAM.
+
+
+# Global Variables
+Identifier | Type/value | Description
+-|-|-
+"pam_vote_length" | int | synced to the "pam_vote_length" convar
+"pam_rtv_enabled" | bool | synced to the "pam_rtv_enabled" convar
+"pam_rtv_percentage" | float | synced to the "pam_rtv_percentage" convar 
+
+# Important Clientsided Functions
+Name | Parameters | Returns | Description
+-|-|-|-
+PAM.RegisterExtension | extension | | Adds the extension. Should be called in the "PAM_Register_Client_Extensions" hook.
+PAM.AddToFavorites | string (mapname) |  | Adds the given map to favorites.
+PAM.RemoveFromFavorites | string (mapname) | Removes the given map from favorites.
+PAM.IsFavorite | string (mapname) | bool | Checks if the given map is favorited.
+PAM.Vote | int (map_id) | | Makes the local player vote for the map with the given id.
+PAM.UnVote | | | Makes the local player revoke their vote.
+PAM.VoteRTV | | | Makes the local player vote for RTV.
+PAM.UnVoteRTV | | | Makes the loval player revoke their vote for RTV.
+PAM.WantsRTV | player (ply) | checks if the given player wants to rock the vote.
+PAM.GetMapIconMat | string (mapname) | Material (map icon) or nil | Searches for an icon for the given map and returns it as material. When no icon is found it returns nil.
 
 - setup
   1. Create a gmod addon that has a lua file in `lua/pam/client/extensions` or `lua/pam/server/extensions` depending on what kind of extension you want to create.
@@ -25,6 +46,30 @@ end
 # Client Extensions
 - The server will mark all files in `lua/pam/client/extensions` to be sent to clients when they join the server.
 - Clients will automatically include all files in `lua/pam/client/extensions`.
+
+## Important Variables
+Name | Type/value | LifeCycle| Description
+-|-|-|-
+PAM | table | - | stores all important vote related variables
+PAM.STATE_DISABLED | - | Constant | unique identifier for the state where no vote has started yet
+PAM.STATE_STARTED | - | Constant  | unique identifier for the state where a vote has started, but the winner yet has to be decided
+PAM.STATE_FINISHED | - | Constant  | unique identifier for the state where a vote has finished and the winner is decided
+PAM.state | - | gets updated on state changes | stores the current state of the vote.
+PAM.maps | table(MapInfo) | only valid while a vote is happening | stores all currently votable maps once a vote has started
+PAM.votes | table(SteamID->mapID) | only valid while a vote is happening | stores all current votes
+PAM.players_wanting_rtv | table(player) | empty when noone voted for rtv | stores all players who want to rock the vote.
+PAM.winning_map_id | int | only valid when the winner was announced | stores the id of the map that has won the vote
+PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning map will be selected
+
+# Important Functions
+Name | Parameters | Returns | Description
+-|-|-|-
+PAM.AddToFavorites | string (option_name) |  | Adds the given option to favorites.
+PAM.RemoveFromFavorites | string (option_name) | Removes the given option from favorites.
+PAM.IsFavorite | string (option_name) | bool | Checks if the given option is favorited.
+PAM.Vote | int (option_id) | | Makes the local player vote for the option with the given id.
+PAM.UnVote | | | Makes the local player revoke their vote.
+PAM.GetIconMaterial | string (option_name) | Material (option icon) or nil | Searches for an icon for the given option and returns it as a material. When no icon is found it returns nil.
 
 ## Regular Events
 
