@@ -14,7 +14,7 @@ pam/map_provider | enabled | enables/disables the map provider | boolean | true 
 pam/map_provider | prefixes | Maps are only selected when at least one prefix fits. | string | "" | When set to "" this criterion is ignored.
 pam/map_provider | blacklist | Maps on this list won't ever be selected. | string | "" |
 pam/map_provider | whitelist | Maps on this list can be selected even when the prefixes don't fit. | string | "" | 
-pam/map_provider | limit | The amount of maps that will be selected. | integer | 20 | When set to "" this criterion is ignored.
+pam/map_provider | limit | The amount of maps that will be selected. | integer | 20 | When set to 0 all maps that fit the other criteria are selected.
 pam/map_provider | cooldown | The amount of mapchanges it takes until a map is selectable again | integer | 3 | Set this to 0 to disable the cooldown
 
 ### Lottery Voting settings
