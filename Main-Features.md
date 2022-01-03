@@ -1,7 +1,3 @@
-# Vote Power
-By default everyone has a vote power of 1.
-Other addons can modify the vote power with pam extensions.
-
 # Pickcounts
 PAM saves how often each option was picked. This is saved server sided.
 
@@ -31,4 +27,5 @@ Other addons can add lots of different types of features using pam extensions:
 - New options to vote on
 - New types of vote
 - New sources for map icons
+- vote power modification
 - ...
