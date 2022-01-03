@@ -1,5 +1,5 @@
 # Main Configuration
-PAM is configured via pacoman.
+PAM uses pacoman.
 
 ## PAM settings
 Path | Setting | Description | Type | Default| Special values
