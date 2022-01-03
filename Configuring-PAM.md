@@ -9,6 +9,7 @@ server_settings/pam | vote_length | The length of a map vote| integer | 30|
 ## Map Provider settings
 Path | Setting | Description | Type | Default| Special values
 -|-|-|-|-|-
+server_settings/pam/map_provider | enabled | enables/disables the map provider | boolean | true |
 server_settings/pam/map_provider | prefixes | Maps are only selected when at least one prefix fits. | string | "" | When set to "" this criterion is ignored.
 server_settings/pam/map_provider | blacklist | Maps on this list won't ever be selected. | string | "" |
 server_settings/pam/map_provider | whitelist | Maps on this list can be selected even when the prefixes don't fit. | string | "" | 
