@@ -36,7 +36,7 @@ ToggleVisibility | Called when a client uses the "pam_toggle_menu" command. Use 
 OnVoteStarted | Called when a vote starts. The PAM table is full of all information about the current vote at this point. |
 OnVoteCanceled | Called when the current vote is canceled. |
 OnWinnerAnnounced | Called when the winner of the vote is announced. The PAM table contains information on the winner at this point. |
-OnVoterAdded | Called when a client has voted for an option | `ply` the voter, `int` the id of the option
+OnVoterAdded | Called when a client has voted for an option | `ply` the voter, `number` the id of the option
 OnVoterRemoved | Called when a client removed their vote for an option | `ply` the voter
 OnOptionFavorited | Called when the client adds an option to their favorites | `string` the name of the option
 OnOptionUnFavorited | Called when the client removes an option from their favorites | `string` the name of the option
