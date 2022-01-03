@@ -4,7 +4,9 @@ Extensions allow adding more features to PAM.
   1. Create a gmod addon that has a lua file in `lua/pam/client/extensions` or `lua/pam/server/extensions` depending on what kind of extension you want to create.
   2. Add functionality by adding fields to the `PAM_EXTENSION` table from within the script.
   3. fields with names of events will automatically be called as functions. (see event lists below)
-  4. You can create and run custom events by calling `PAM.extension_handler.RunEvent(event_id, parameters...)`. This will also call a hook with the id `PAM_[event_id]` and the parameters.
+  4. Add custom events if you want:
+    - Call `PAM.extension_handler.RunEvent(event_name, parameters...)` to create and run a new regular event. This will also call a hook with the id `PAM_[event_id]` and the parameters.
+    - Call `PAM.extension_handler.RunReturningEvent(event_name, parameters...)` to create and run a new returning event. This will first call a hook with the id `PAM_[event_id]` and the parameters. When the hook returns nothing it will run this event on all Extensions until it finds something to return.
 
 ```lua
 -- EXAMPLE
