@@ -81,4 +81,4 @@ GetWinningKey | Find and return the winning option out of a table of vote result
 ## Avalanching Events
 Name|Description|combine_function|parameters
 -|-|-|-
-GetVotePower | Find and return the vote power for any given player | `steamid` the steam id of the player to determine the vote power for
+GetVotePower | Find and return the vote power for any given player | The vote power will be multiplied with all other vote powers other addons provide. | `steamid` the steam id of the player to determine the vote power for
