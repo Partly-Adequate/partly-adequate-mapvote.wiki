@@ -21,5 +21,28 @@ end
 - The server will mark all files in `lua/pam/client/extensions` to be sent to clients when they join the server.
 - Clients will automatically include all files in `lua/pam/client/extensions`.
 
+## Regular Events
+Name|Description|parameters
+-|-|-
+Initialize | Called when the extension is registered. This is the only event that's also called when the extension is disabled |
+OnInitialize | Called during the Initialize hook |
+ToggleVisibility | Called when a client uses the "pam_toggle_menu" command. Use this to hide/show custom PAM votescreens. |
+OnVoteStarted | Called when a vote starts. The PAM table is full of all information about the current vote at this point. |
+OnVoteCanceled | Called when the current vote is canceled. |
+OnWinnerAnnounced | Called when the winner of the vote is announced |
+OnVoterAdded | Called when a client has voted for an option | `ply` the voter, `int` the id of the option
+OnVoterRemoved | Called when a client removed their vote for an option | `ply` the voter
+OnOptionFavorited | Called when the client adds an option to their favorites | `option_name` the name of the option
+OnOptionUnFavorited | Called when the client removes an option from their favorites | `option_name` the name of the option
+OnGamemodeChanged | Called when the current gamemode changes | `string` the name of the gamemode
+
+## Returning Events
+Name|Description|parameters
+-|-|-
+
+## Avalanching Events
+Name|Description|parameters
+-|-|-
+
 # Server Extensions
 - The server will automatically include all files in `lua/pam/server/extensions`.
