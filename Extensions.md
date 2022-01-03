@@ -79,6 +79,6 @@ Name|Description|parameters
 GetWinningKey | Find and return the winning option out of a table of vote results | `table` A table that translates from option ids to the total vote power.
 
 ## Avalanching Events
-Name|Description|combine_function|parameters
+Name|Description|Combine Function|parameters
 -|-|-|-
 GetVotePower | Find and return the vote power for any given player | The vote power will be multiplied with all other vote powers other addons provide. | `steamid` the steam id of the player to determine the vote power for
