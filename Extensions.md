@@ -1,4 +1,7 @@
-- setup
+Extensions are a way to extend PAM's functionality
+- [Default Client Extensions](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/client/extensions)
+- [Default Server Extensions](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/server/extensions)
+- Create your own
   1. Create a gmod addon that has a lua file in `lua/pam/client/extensions` or `lua/pam/server/extensions` depending on what kind of extension you want to create.
   2. Add functionality by adding fields to the `PAM_EXTENSION` table from within the script.
   3. fields with names of events will automatically be called as functions. (see event lists below)
