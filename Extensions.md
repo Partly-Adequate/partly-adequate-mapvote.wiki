@@ -64,11 +64,11 @@ OnInitialize | Called during the Initialize hook |
 StateRequest | Called when a client requests a state update. | `ply` the client that requested the update
 RegisterSpecialOptions | Called to register special voting options with [PAM.RegisterOption](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/server/sv_pam.lua#L69) |
 RegisterOptions | Called to register special voting options with [PAM.RegisterOption](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/server/sv_pam.lua#L69) |
-OnVoteStarted |  |
-OnOptionWon |  |
-OnGamemodeChanged |  |
-OnRoundEnded |  |
-PreMapChanged |  |
+OnVoteStarted | Called when a vote is started |
+OnOptionWon | Called when the winner is clear | `option` the winning option
+OnGamemodeChanged | Called when the gamemode is changed using [PAM.ChangeGamemode](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/server/sv_pam.lua#L108) | `string` the name of the new gamemode
+OnRoundEnded | Called when the current round ends |
+PreMapChanged | Called before the map is changed using [PAM.ChangeMap](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/server/sv_pam.lua#L124) | `string` map_name
 OnVoteCanceled |  |
 OnVoterAdded |  |
 OnVoterRemoved |  |
