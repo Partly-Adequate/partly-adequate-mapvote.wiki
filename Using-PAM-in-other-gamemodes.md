@@ -7,4 +7,4 @@ PAM can also be started (and cancelled) using [ULX](https://steamcommunity.com/s
 Call PAM.Start() to start pam once the round limit is reached.
 Call PAM.EndRound() whenever a round ends.
 
-Check [this file]() for example implementations for some gamemodes.
+Check [this file](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/server/extensions/terrortown_support.lua) for an example implementation.
