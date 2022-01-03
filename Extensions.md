@@ -38,17 +38,19 @@ OnVoteCanceled | Called when the current vote is canceled. |
 OnWinnerAnnounced | Called when the winner of the vote is announced. The PAM table contains information on the winner at this point. |
 OnVoterAdded | Called when a client has voted for an option | `ply` the voter, `int` the id of the option
 OnVoterRemoved | Called when a client removed their vote for an option | `ply` the voter
-OnOptionFavorited | Called when the client adds an option to their favorites | `option_name` the name of the option
-OnOptionUnFavorited | Called when the client removes an option from their favorites | `option_name` the name of the option
+OnOptionFavorited | Called when the client adds an option to their favorites | `string` the name of the option
+OnOptionUnFavorited | Called when the client removes an option from their favorites | `string` the name of the option
 OnGamemodeChanged | Called when the current gamemode changes | `string` the name of the gamemode
 
 ## Returning Events
 Name|Description|parameters
 -|-|-
+GetIconMaterial | Gets the material for a votable option | `string` name of the option
 
 ## Avalanching Events
-Name|Description|parameters
--|-|-
+Name|Description|combine_function|parameters
+-|-|-|-
+
 
 # Server Extensions
 - The server will automatically include all files in `lua/pam/server/extensions`.
