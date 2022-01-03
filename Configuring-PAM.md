@@ -15,3 +15,13 @@ server_settings/pam/map_provider | blacklist | Maps on this list won't ever be s
 server_settings/pam/map_provider | whitelist | Maps on this list can be selected even when the prefixes don't fit. | string | "" | 
 server_settings/pam/map_provider | limit | The amount of maps that will be selected. | integer | 20 | When set to "" this criterion is ignored.
 server_settings/pam/map_provider | cooldown | The amount of mapchanges it takes until a map is selectable again | integer | 3 | Set this to 0 to disable the cooldown
+
+## Lottery Voting settings
+Path | Setting | Description | Type | Default| Special values
+-|-|-|-|-|-
+server_settings/pam/lottery_voting | enabled | enables/disables lottery voting | boolean | true |
+
+## Terrortown Support settings
+Path | Setting | Description | Type | Default| Special values
+-|-|-|-|-|-
+server_settings/pam/terrortown_support | enabled | enables/disables terrortown support (requires a map change to take effect) | boolean | true |
