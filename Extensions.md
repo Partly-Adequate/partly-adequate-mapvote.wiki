@@ -105,7 +105,7 @@ PAM.ChangeGamemode | table (option) | | Change the gamemode to the one provided 
 PAM.ChangeMap | table (option) | | Change the map to the one provided in option.name
 PAM.EndRound | | | Notify PAM that the round has ended.
 PAM.Cancel | | | Cancel the current vote
-PAM.GetPickCount | option_name | number | Get the amount of times the option was picked.
+PAM.GetPickCount | option_name | number | Returns the amount of times the option was picked.
 
 ## Regular Events
 
