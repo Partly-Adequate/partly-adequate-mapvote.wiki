@@ -54,3 +54,31 @@ Name|Description|combine_function|parameters
 
 # Server Extensions
 - The server will automatically include all files in `lua/pam/server/extensions`.
+
+## Regular Events
+
+Name|Description|parameters
+-|-|-
+Initialize | Called when the extension is registered. This is the only event that's also called when the extension is disabled |
+OnInitialize | Called during the Initialize hook |
+StateRequest | Called when a client requests a state update. | `ply` the client that requested the update
+RegisterSpecialOptions | Called to register special voting options with [PAM.RegisterOption](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/server/sv_pam.lua#L69) |
+RegisterOptions | Called to register special voting options with [PAM.RegisterOption](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/server/sv_pam.lua#L69) |
+OnVoteStarted |  |
+OnOptionWon |  |
+OnGamemodeChanged |  |
+OnRoundEnded |  |
+PreMapChanged |  |
+OnVoteCanceled |  |
+OnVoterAdded |  |
+OnVoterRemoved |  |
+
+## Returning Events
+Name|Description|parameters
+-|-|-
+GetIconMaterial | Gets the material for a votable option | `string` name of the option
+
+## Avalanching Events
+Name|Description|combine_function|parameters
+-|-|-|-
+
