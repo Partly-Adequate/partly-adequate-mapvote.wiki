@@ -1,5 +1,5 @@
 # Main Configuration
-PAM uses pacoman.
+PAM uses [pacoman](https://github.com/Partly-Adequate/partly-adequate-configuration-manager).
 
 ## Server
 ### PAM settings
