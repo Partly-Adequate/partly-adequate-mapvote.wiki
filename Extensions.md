@@ -28,14 +28,16 @@ end
 Name | Type/value | LifeCycle| Description
 -|-|-|-
 PAM | table | - | stores all important vote related variables
-PAM.STATE_DISABLED | - | Constant | unique identifier for the state where no vote has started yet
-PAM.STATE_STARTED | - | Constant  | unique identifier for the state where a vote has started, but the winner yet has to be decided
-PAM.STATE_FINISHED | - | Constant  | unique identifier for the state where a vote has finished and the winner is decided
+PAM.STATE_DISABLED | - | Constant | unique identifier for the state when no vote has started yet
+PAM.STATE_STARTED | - | Constant  | unique identifier for the state when a vote has started, but the winner yet has to be decided
+PAM.STATE_FINISHED | - | Constant  | unique identifier for the state when a vote has finished and the winner is decided
 PAM.state | - | gets updated on state changes | stores the current state of the vote.
-PAM.maps | table(MapInfo) | only valid while a vote is happening | stores all currently votable maps once a vote has started
-PAM.votes | table(SteamID->mapID) | only valid while a vote is happening | stores all current votes
-PAM.players_wanting_rtv | table(player) | empty when noone voted for rtv | stores all players who want to rock the vote.
-PAM.winning_map_id | int | only valid when the winner was announced | stores the id of the map that has won the vote
+PAM.options | table(OptionInfo) | only valid while a vote is happening | stores all currently votable options once a vote has started
+PAM.option_count | int | only valid while a vote is happening | stores the total number of options
+PAM.special_option_count | int | only valid while a vote is happening | stores the total number of special options
+PAM.votes | table(SteamID->OptionID) | only valid while a vote is happening | stores all current votes
+PAM.vote_type | string | stores the id of the current vote type
+PAM.winning_option_id | int | only valid when the winner was announced | stores the id of the option that has won the vote
 PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning map will be selected
 
 ## Important Functions
