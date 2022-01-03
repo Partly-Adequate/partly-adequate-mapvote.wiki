@@ -16,7 +16,7 @@ Other addons can add support for more gamemodes with pam extensions.
 
 # UI Independence
 PAM doesn't come with any ui.
-UI can be added with other addons.
+Other addons can add support for more ui systems with pam extensions.
 
 # Voting System Independence
 Pam comes with Lottery voting.
