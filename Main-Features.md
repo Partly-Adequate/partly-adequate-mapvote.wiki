@@ -12,7 +12,7 @@ Server sided default extensions:
 
 # Gamemode Independence
 PAM supports terrortown natively.
-Support for other gamemodes can be handled with other addons.
+Other addons can add support for more gamemodes with pam extensions.
 
 # UI Independence
 PAM doesn't come with any ui.
@@ -20,7 +20,11 @@ UI can be added with other addons.
 
 # Voting System Independence
 Pam comes with Lottery voting.
-Other voting systems (plurality) can be added with other addons.
+Other addons can add more voting systems with pam extensions.
+
+# Vote Power
+By default everyone has a vote power of 1.
+Other addons can modify the vote power with pam extensions.
 
 # Pickcounts
 PAM saves how often each option was picked. This is saved server sided.
