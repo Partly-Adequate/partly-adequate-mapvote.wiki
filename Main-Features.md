@@ -5,7 +5,7 @@ PAM saves how often each option was picked. This is saved server sided.
 Options can be added to favorites which allows for easier navigation.
 
 # QOL
-- The command ```pam_toggle_menu``` closes / opens any votescreen once a vote has started
+- The command ```pam_toggle_menu``` closes / opens any votescreen that supports it once a vote has started
 - Adds ULX commands for starting/canceling a vote.
 
 # Extensions
