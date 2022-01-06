@@ -20,7 +20,12 @@ pam/map_provider | cooldown | The amount of mapchanges it takes until a map is s
 ### Lottery Voting settings
 Path | Setting | Description | Type | Default| Special values
 -|-|-|-|-|-
-pam/lottery_voting | enabled | enables/disables lottery voting | boolean | true |
+pam/lottery_voting | enabled | enables/disables lottery voting | boolean | true | Make sure to disable any other vote type
+
+### Plurality Voting settings
+Path | Setting | Description | Type | Default| Special values
+-|-|-|-|-|-
+pam/lottery_voting | enabled | enables/disables plurality voting | boolean | true | Make sure to disable any other vote type
 
 ### Terrortown Support settings
 Path | Setting | Description | Type | Default| Special values
