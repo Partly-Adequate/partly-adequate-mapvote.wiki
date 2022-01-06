@@ -25,7 +25,7 @@ pam/lottery_voting | enabled | enables/disables lottery voting | boolean | true 
 ### Plurality Voting settings
 Path | Setting | Description | Type | Default| Special values
 -|-|-|-|-|-
-pam/lottery_voting | enabled | enables/disables plurality voting | boolean | true | Make sure to disable any other vote type
+pam/plurality_voting | enabled | enables/disables plurality voting | boolean | true | Make sure to disable any other vote type
 
 ### Terrortown Support settings
 Path | Setting | Description | Type | Default| Special values
