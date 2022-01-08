@@ -20,7 +20,7 @@ Extensions are a way to extend PAM's functionality
 
 # Create your own
   1. Create a gmod addon that has a lua file in `lua/pam/client/extensions` or `lua/pam/server/extensions` depending on what kind of extension you want to create.
-  2. Add functionality by adding fields to the `PAM_EXTENSION` table from within the script.
+  2. Add functionality by adding fields to the `PAM_EXTENSION` table from within the script. (The `name` field needs to be set for it to register as an extension. e.g.: `PAM_EXTENSION.name = "example"`)
   3. fields with names of events will automatically be called as functions. (see event lists below)
   4. Add custom events if you want:
       - Call [PAM.extension_handler.RunEvent](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/sh_extension_handler.lua#L50) to create and run a new regular event. This will also call a hook with the id `PAM_[event_id]` and the parameters.
