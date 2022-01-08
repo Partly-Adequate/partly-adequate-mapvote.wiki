@@ -141,7 +141,7 @@ PAM.Start | string (vote type), function (winner callback override), number (vot
 PAM.RegisterOption | string (option_name), function option_win_callback | | Registers an option for the current vote. leave option_win_callback blank to use the default callback for the vote.
 PAM.ChangeGamemode | table (option) | | Change the gamemode to the one provided in option.name
 PAM.ChangeMap | table (option) | | Change the map to the one provided in option.name
-PAM.EndRound | | | Notify PAM that the round has ended.
+PAM.EndRound | | | Notify PAM that the round has ended by calling this function.
 PAM.Cancel | | | Cancel the current vote
 PAM.GetPickCount | option_name | number | Returns the amount of times the option was picked.
 
