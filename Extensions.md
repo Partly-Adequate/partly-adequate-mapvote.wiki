@@ -1,7 +1,7 @@
 Extensions are a way to extend PAM's functionality
 - [Default Client Extensions](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/client/extensions)
 - [Default Server Extensions](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/server/extensions)
-- Create your own
+# Create your own
   1. Create a gmod addon that has a lua file in `lua/pam/client/extensions` or `lua/pam/server/extensions` depending on what kind of extension you want to create.
   2. Add functionality by adding fields to the `PAM_EXTENSION` table from within the script.
   3. fields with names of events will automatically be called as functions. (see event lists below)
@@ -23,11 +23,11 @@ function PAM_EXTENSION:OnInitialize()
 end
 ```
 
-# Client Extensions
+## Client Extensions
 - The server will mark all files in `lua/pam/client/extensions` to be sent to clients when they join the server.
 - Clients will automatically include all files in `lua/pam/client/extensions`.
 
-## Important Variables
+### Important Variables
 Name | Type/value | LifeCycle| Description
 -|-|-|-
 PAM | table | - | stores all important vote related variables
@@ -43,7 +43,7 @@ PAM.vote_type | string | stores the id of the current vote type
 PAM.winning_option_id | int | only valid when the winner was announced | stores the id of the option that has won the vote
 PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning option will be selected
 
-## Important Functions
+### Important Functions
 Name | Parameters | Returns | Description
 -|-|-|-
 PAM.AddToFavorites | string (option_name) |  | Adds the given option to favorites.
@@ -53,7 +53,7 @@ PAM.Vote | int (option_id) | | Makes the local player vote for the option with t
 PAM.UnVote | | | Makes the local player revoke their vote.
 PAM.GetIconMaterial | string (option_name) | Material (option icon) or nil | Searches for an icon for the given option and returns it as a material. When no icon is found it returns nil.
 
-## Regular Events
+### Regular Events
 
 Name|Description|parameters
 -|-|-
@@ -69,20 +69,20 @@ OnOptionFavorited | Called when the client adds an option to their favorites | `
 OnOptionUnFavorited | Called when the client removes an option from their favorites | `string` the name of the option
 OnGamemodeChanged | Called when the current gamemode changes | `string` the name of the gamemode
 
-## Returning Events
+### Returning Events
 Name|Description|parameters
 -|-|-
 GetIconMaterial | Gets the material for a votable option | `string` name of the option
 
-## Avalanching Events
+### Avalanching Events
 Name|Description|combine_function|parameters
 -|-|-|-
 
 
-# Server Extensions
+## Server Extensions
 - The server will automatically include all files in `lua/pam/server/extensions`.
 
-## Important Variables
+### Important Variables
 Name | Type/value | LifeCycle| Description
 -|-|-|-
 PAM | table | - | stores all important vote related variables
@@ -98,7 +98,7 @@ PAM.vote_type | string | stores the id of the current vote type
 PAM.winning_option_id | int | only valid when the winner was announced | stores the id of the option that has won the vote
 PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning option will be selected
 
-## Important Functions
+### Important Functions
 
 Name | Parameters | Returns | Description
 -|-|-|-
@@ -110,7 +110,7 @@ PAM.EndRound | | | Notify PAM that the round has ended.
 PAM.Cancel | | | Cancel the current vote
 PAM.GetPickCount | option_name | number | Returns the amount of times the option was picked.
 
-## Regular Events
+### Regular Events
 
 Name|Description|parameters
 -|-|-
@@ -128,12 +128,12 @@ OnVoteCanceled | Called when the vote is canceled |
 OnVoterAdded | Called when a voter is added | `ply` voter, `number` option_id
 OnVoterRemoved | Called when a voter is removed | `ply` voter
 
-## Returning Events
+### Returning Events
 Name|Description|parameters
 -|-|-
 GetWinningKey | Find and return the winning option out of a table of vote results | `table` A table that translates from option ids to the total vote power.
 
-## Avalanching Events
+### Avalanching Events
 Name|Description|Combine Function|parameters
 -|-|-|-
 GetVotePower | Find and return the vote power for any given player | The vote power will be multiplied with all other vote powers other addons provide. | `steamid` the steam id of the player to determine the vote power for
