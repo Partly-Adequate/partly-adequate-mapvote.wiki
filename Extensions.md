@@ -1,6 +1,23 @@
 Extensions are a way to extend PAM's functionality
-- [Default Client Extensions](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/client/extensions)
-- [Default Server Extensions](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/server/extensions)
+
+# Default Extensions
+- The default client extensions are located [here](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/client/extensions).
+  - **map icons**
+    - Provides map-icons from the `maps` and `maps/thumb` folder.
+  - **special icons**
+    - Provides icons for special options from the `materials/vgui/pam/special_options` folder.
+- The default server extensions are located [here](https://github.com/Partly-Adequate/partly-adequate-mapvote/tree/master/partly_adequate_mapvote/lua/pam/server/extensions)
+  - **custom round counter**
+    - Can be used to start pam after a set number of rounds. (useful when you intend to provide more than one gamemode on the server)
+  - **lottery vote**
+    - PAM's default vote results evaluation system. One vote is picked (chances depend on vote power) and the option it votes for is the winner.
+  - **plurality vote**
+    - Alternative voting system where the option with the most cumulative vote power wins.
+  - **map provider**
+    - Gives PAM some maps to vote on and allows filtering for certain criteria.
+  - **terrortown support**
+    - Adds support for the terrortown gamemode.
+
 # Create your own
   1. Create a gmod addon that has a lua file in `lua/pam/client/extensions` or `lua/pam/server/extensions` depending on what kind of extension you want to create.
   2. Add functionality by adding fields to the `PAM_EXTENSION` table from within the script.
