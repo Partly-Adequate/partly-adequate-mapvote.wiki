@@ -44,6 +44,15 @@ end
 - The server will mark all files in `lua/pam/client/extensions` to be sent to clients when they join the server.
 - Clients will automatically include all files in `lua/pam/client/extensions`.
 
+### Structures
+- OptionInfo
+  - id
+    - number used for unique identification
+  - name
+    - the option name as a string
+  - playcount
+    - the number of times this option has been picked
+
 ### Important Variables
 Name | Type/value | LifeCycle| Description
 -|-|-|-
@@ -98,6 +107,15 @@ Name|Description|combine_function|parameters
 
 ## Server Extensions
 - The server will automatically include all files in `lua/pam/server/extensions`.
+
+### Structures
+- OptionInfo
+  - id
+    - number used for unique identification
+  - name
+    - the option name as a string
+  - playcount
+    - the number of times this option has been picked
 
 ### Important Variables
 Name | Type/value | LifeCycle| Description
