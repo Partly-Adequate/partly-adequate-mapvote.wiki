@@ -27,8 +27,8 @@ Extensions are a way to extend PAM's functionality
       - Call [PAM.extension_handler.RunReturningEvent](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/sh_extension_handler.lua#L62) to create and run a new returning event. This will first call a hook with the id `PAM_[event_id]` and the parameters. When the hook returns nothing it will run this event on all Extensions until it finds something to return. This will return nil when nothing is found (e.g.: Map icons)
       - Call [PAM.extension_handler.RunAvalanchingEvent](https://github.com/Partly-Adequate/partly-adequate-mapvote/blob/master/partly_adequate_mapvote/lua/pam/sh_extension_handler.lua#L79)` to create and run a new avalanching event. This will first call a hook with the id `PAM_[event_id]` and the parameters. The value the hook returns will be combined with all values all extensions return using the provided combine function. Returns nil when nothing is found. (e.g.: Vote power multipliers)
 
+## Basic example extension
 ```lua
--- EXAMPLE
 -- the name of the extension
 PAM_EXTENSION.name = "example"
 -- this extension will be enabled by default
