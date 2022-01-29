@@ -162,11 +162,13 @@ PreMapChanged | Called before the map is changed using [PAM.ChangeMap](https://g
 OnVoteCanceled | Called when the vote is canceled |
 OnVoterAdded | Called when a voter is added | `ply` voter, `number` option_id
 OnVoterRemoved | Called when a voter is removed | `ply` voter
+SetRoundCounter | Changes the current round counter of the custom round counter extension | `number` new value |
 
 ### Returning Events
-Name|Description|parameters
--|-|-
-GetWinningKey | Find and return the winning option out of a table of vote results | `table` A table that translates from option ids to the total vote power.
+Name|Description|parameters|return type
+-|-|-|-
+GetWinningKey | Find and return the winning option_id out of a table of vote results | | `table` A table that translates from option ids to the total vote power. | `string`
+GetRoundCounter | Returns the current round counter of the custom round counter extension | | `number`
 
 ### Avalanching Events
 Name|Description|Combine Function|parameters
