@@ -65,9 +65,9 @@ PAM.options | table(OptionInfo) | only valid while a vote is happening | stores 
 PAM.option_count | int | only valid while a vote is happening | stores the total number of options
 PAM.special_option_count | int | only valid while a vote is happening | stores the total number of special options
 PAM.votes | table(SteamID->OptionID) | only valid while a vote is happening | stores all current votes
-PAM.vote_type | string | stores the id of the current vote type
+PAM.vote_type | string | only valid while a vote is happening | stores the id of the current vote type
 PAM.winning_option_id | int | only valid when the winner was announced | stores the id of the option that has won the vote
-PAM.ends_at | int | only valid when voting | stores the point in time at which the winning option will be selected
+PAM.ends_at | int | only valid while a vote is happening | stores the point in time at which the winning option will be selected
 
 ### Important Functions
 Name | Parameters | Returns | Description
