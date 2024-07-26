@@ -67,13 +67,13 @@ PAM.special_option_count | int | only valid while a vote is happening | stores t
 PAM.votes | table(SteamID->OptionID) | only valid while a vote is happening | stores all current votes
 PAM.vote_type | string | stores the id of the current vote type
 PAM.winning_option_id | int | only valid when the winner was announced | stores the id of the option that has won the vote
-PAM.ends_at | int | only valid when a voting | stores the point in time at which the winning option will be selected
+PAM.ends_at | int | only valid when voting | stores the point in time at which the winning option will be selected
 
 ### Important Functions
 Name | Parameters | Returns | Description
 -|-|-|-
 PAM.AddToFavorites | string (option_name) |  | Adds the given option to favorites.
-PAM.RemoveFromFavorites | string (option_name) | Removes the given option from favorites.
+PAM.RemoveFromFavorites | string (option_name) | | Removes the given option from favorites.
 PAM.IsFavorite | string (option_name) | bool | Checks if the given option is favorited.
 PAM.Vote | int (option_id) | | Makes the local player vote for the option with the given id.
 PAM.UnVote | | | Makes the local player revoke their vote.
